@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026, the OSSys authors. BSD-3-Clause.
+# Copyright (c) 2026, Nick Brown. GPL-3.0-only.
 #
 # Makes the icon set Elementary from a copy of the elementary-add icon theme:
 #
@@ -15,7 +15,7 @@
 # comments are taken out, and a viewBox is added from width and height where
 # a file has none, so that it scales. A file that refers to anything outside
 # itself is left out. The artwork is GPL-3.0-only (see doc/COPYING); this script
-# is OSSys's own.
+# is OSSys's own, under the same licence.
 #
 # Then it copies in the pictures of own/ beside this script, which win over
 # the theme's: OSSys's own drawings of applications whose only counterparts
@@ -23,8 +23,8 @@
 # !clawsmail, !x2go, !pdf, !xplanet, !paint, !scribble, !patience), and of
 # the PDF file type (file_pdf, whose picture in the theme resembled another
 # product's mark; ours is the page of !pdf). They are
-# drawn in the theme's manner by the OSSys project and offered under the
-# set's licence (GPL-3.0-only) as well as OSSys's BSD-3-Clause (doc/SOURCE).
+# drawn in the theme's manner by the OSSys project and are under the
+# set's licence (GPL-3.0-only; doc/SOURCE).
 
 import os
 import re

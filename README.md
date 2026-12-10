@@ -5,9 +5,8 @@ holds the icon set Elementary (/usr/iconsets/Elementary), pictures from the
 elementary-add icon theme, with eleven drawn for OSSys in its manner
 (Elementary/own), and make.py, which made the set.
 
-Licence: GPL-3.0-only (the pictures; make.py is OSSys's own, BSD-3-Clause). NOTICE
-says which files are under which licence; the recipes and tests are OSSys's
-own, BSD-3-Clause.
+Licence: GPL-3.0-only, the pictures and OSSys's own files alike (make.py, the
+eleven pictures drawn for OSSys, the tests). NOTICE says which files are whose.
 
 Optional: an image built without it simply does not offer the set. It
 builds on the base.

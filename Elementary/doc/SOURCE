@@ -7,7 +7,7 @@ CONTRIBUTORS). No version is stated in the theme; the copy used has
 index.theme and its licence dated July 2019 and its icon directories
 January 2020. It was taken from a copy of the theme.
 
-make.py (OSSys's own, BSD-3-Clause, in components/ossys-iconsets/Elementary of
+make.py (OSSys's own, GPL-3.0-only, in components/ossys-iconsets/Elementary of
 OSSys's source) selected them and renamed them to OSSys's sprite names:
 for each sprite, one icon of the theme, its 48 px SVG (else 64 px, else
 128 px, else 32 or 24 px for a few toolbar icons). The drawings are
@@ -25,8 +25,8 @@ mark). The theme had icons for these
 applications only in icons it drew for other products, so they were drawn
 anew for OSSys by the OSSys project (December 2026), in the theme's manner,
 and kept in own/ beside make.py, which copies them in last. They copy no
-other product's logo. Being part of this set they are offered under its
-licence (GPL-3.0-only), and also under OSSys's BSD 3-Clause licence.
+other product's logo. They are part of this set and under its
+licence (GPL-3.0-only).
 
 The pictures are licensed under the GNU General Public License, version 3
 (see COPYING). They are kept in the OSSys image as a separate work: OSSys
