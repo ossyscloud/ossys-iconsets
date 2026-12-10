@@ -1,0 +1,17 @@
+{
+  "name": "ossys-iconsets",
+  "licence": "GPL-3.0-only",
+  "required": false,
+  "needs": [
+    "ossys"
+  ],
+  "ports": [],
+  "apps": [],
+  "bundles": [],
+  "iconsets": [
+    "Elementary"
+  ],
+  "tests": [
+    "tests/iconsets.spec.ts"
+  ]
+}

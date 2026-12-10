@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><radialGradient id="sh"><stop offset="0" stop-opacity=".4"/><stop offset="1" stop-opacity="0"/></radialGradient><linearGradient id="e" x1="0" y1="12" x2="0" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d4d4d4"/></linearGradient><linearGradient id="fl" x1="0" y1="12" x2="0" y2="28" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fafafa"/><stop offset="1" stop-color="#dedede"/></linearGradient><radialGradient id="s" cx="23" cy="26" r="5" fx="22" fy="25" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ff8c82"/><stop offset="1" stop-color="#a10705"/></radialGradient></defs>
+<ellipse cx="24" cy="40" rx="20" ry="2.6" fill="url(#sh)"/>
+<rect x="4.5" y="11.5" width="39" height="27" rx="2" fill="url(#e)" stroke="#8a8a8a"/>
+<path d="M5.5 37.5L19 25.5M42.5 37.5L29 25.5" stroke="#a8a8a8" fill="none"/>
+<path d="M5 12.5L24 28.5L43 12.5" fill="url(#fl)" stroke="#8a8a8a" stroke-linejoin="round"/>
+<path d="M6.5 12.5H41.5" stroke="#fff"/>
+<circle cx="24" cy="27" r="4.6" fill="url(#s)" stroke="#7a0000"/>
+<circle cx="24" cy="27" r="2.6" fill="none" stroke="#fff" stroke-opacity=".5"/>
+</svg>

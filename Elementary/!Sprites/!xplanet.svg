@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><radialGradient id="sh"><stop offset="0" stop-opacity=".4"/><stop offset="1" stop-opacity="0"/></radialGradient><radialGradient id="o" cx="17" cy="15" r="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#9fdcff"/><stop offset="0.5" stop-color="#3584e4"/><stop offset="1" stop-color="#163e7a"/></radialGradient><linearGradient id="l" x1="0" y1="8" x2="0" y2="40" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#b6e86e"/><stop offset="1" stop-color="#3a8a12"/></linearGradient><linearGradient id="n" x1="14" y1="0" x2="42" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#08142e" stop-opacity="0"/><stop offset="0.55" stop-color="#08142e" stop-opacity="0"/><stop offset="1" stop-color="#08142e" stop-opacity="0.7"/></linearGradient><clipPath id="c"><circle cx="24" cy="23" r="18"/></clipPath></defs>
+<ellipse cx="24" cy="44" rx="15" ry="2.4" fill="url(#sh)"/>
+<circle cx="24" cy="23" r="18.5" fill="url(#o)"/>
+<g clip-path="url(#c)" fill="url(#l)" stroke="#2d6a0d" stroke-width=".6" stroke-opacity=".6"><path d="M9 9C14 5 21 7 22.5 11.5C23.5 15 19.5 16.5 20.5 20.5C21.5 25 17.5 28 15.5 24.5C13.5 21.5 8 21 6.5 17.5C5.5 14 7 11 9 9Z"/><path d="M27 24C30.5 21.5 35 23 36 27.5C37 32 33.5 37 30 39.5C27.5 41 26.5 36.5 27.5 33C28 30 24.5 27.5 27 24Z"/><path d="M29.5 9.5C33 8 38 10 41 14C39 16.5 35 15.5 32.5 16.5C30 15.5 28 12 29.5 9.5Z"/><path d="M11 33C13 32 15.5 33.5 15 35.5C14 37 11.5 36.5 11 35Z"/></g>
+<circle cx="24" cy="23" r="18.5" fill="url(#n)"/>
+<ellipse cx="17" cy="13" rx="7" ry="4" transform="rotate(-30 17 13)" fill="#fff" fill-opacity=".3"/>
+<circle cx="24" cy="23" r="18.5" fill="none" stroke="#0f2f5c" stroke-opacity=".7"/>
+</svg>

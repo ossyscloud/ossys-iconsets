@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><radialGradient id="sh"><stop offset="0" stop-opacity=".4"/><stop offset="1" stop-opacity="0"/></radialGradient><linearGradient id="n" x1="0" y1="7" x2="0" y2="41" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff6a8"/><stop offset="1" stop-color="#f6c342"/></linearGradient><linearGradient id="cu" x1="33" y1="33" x2="38" y2="38" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fff4b0"/><stop offset="1" stop-color="#e0a92a"/></linearGradient><linearGradient id="pb" x1="0" y1="-2.6" x2="0" y2="2.6" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffa94d"/><stop offset="1" stop-color="#c64600"/></linearGradient><linearGradient id="pf" x1="0" y1="-2.6" x2="0" y2="2.6" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f4f4f4"/><stop offset="1" stop-color="#8f8f8f"/></linearGradient></defs>
+<ellipse cx="24" cy="43" rx="17" ry="2.4" fill="url(#sh)"/>
+<path d="M6.5 6.5H41.5V33L33 41.5H6.5Z" fill="url(#n)" stroke="#c88a16" stroke-linejoin="round"/>
+<path d="M7.5 7.5H40.5V11H7.5Z" fill="#e8b23a" fill-opacity=".35"/>
+<path d="M41.5 33H35.5C34.2 33 33 34.2 33 35.5V41.5Z" fill="url(#cu)" stroke="#c88a16" stroke-linejoin="round"/>
+<path d="M11 19C13.5 14 16 24 19 18.5C21.5 14 23.5 23 26.5 18C29 14 31 21 35 16.5" fill="none" stroke="#1c71d8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M11 28C14 25 17 31 20.5 27.5" fill="none" stroke="#1c71d8" stroke-width="2" stroke-linecap="round"/>
+<g transform="translate(21 30.5) rotate(-42)"><path d="M6.5 -2.6H21V2.6H6.5Z" fill="url(#pb)" stroke="#7a2c00" stroke-width=".8"/><path d="M6.5 0H21" stroke="#fff" stroke-opacity=".4" stroke-width=".8"/><rect x="21" y="-2.6" width="2.4" height="5.2" fill="url(#pf)" stroke="#666" stroke-width=".8"/><path d="M23.4 -2.6H25.5C26.6 -2.6 27.2 -1.4 27.2 0S26.6 2.6 25.5 2.6H23.4Z" fill="#f66151" stroke="#8a1820" stroke-width=".8"/><path d="M0 0L6.5 -2.6V2.6Z" fill="#f2d2a0" stroke="#8a6a3a" stroke-width=".8" stroke-linejoin="round"/><path d="M0 0L2.2 -.9V.9Z" fill="#333"/></g>
+</svg>
