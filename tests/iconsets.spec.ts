@@ -8,7 +8,6 @@ import { boot } from "@ossys/test-kit/e2e";
 test.setTimeout(150_000);
 
 const bar = (page: Page, name: string) => page.locator(`#iconbar .icon[data-icon-name="${name}"]`);
-const titled = (page: Page, kind: string, title: RegExp) => page.locator(`.window[data-kind="${kind}"]`).filter({ has: page.locator(".title", { hasText: title }) });
 const item = (win: Locator, name: string) => win.locator(".item").filter({ has: win.page().locator("span", { hasText: new RegExp(`^${name.replace(/[!$]/g, "\\$&")}$`) }) });
 const apps = (page: Page) => page.locator('.window[data-kind="icons"][data-help^="/apps"]');
 async function openApps(page: Page) {
