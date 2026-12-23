@@ -33,6 +33,15 @@ run by hand with node, as each says. `component.json`'s `tests` lists them all.
 
 Here: `tests/iconsets.spec.ts` (Elementary's drawings of the bundled applications' icons).
 
+## Corresponding source
+
+The set's pictures are SVG files, the form in which they are drawn and changed: this
+repository, at the commit the base's `components.json` pins, is their complete source
+(`Elementary/doc/SOURCE` says which theme they come from and what `make.py` changed).
+Whoever serves an image with the set conveys it under GPL-3.0, and offers its source by
+offering this repository at that commit from the same place, or from another server they
+make sure stays available (GPL-3.0 section 6(d)).
+
 ## Where it lives
 
 Its repository is named in the base's `components.json`
