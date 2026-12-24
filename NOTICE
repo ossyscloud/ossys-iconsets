@@ -8,12 +8,15 @@ Elementary/!Sprites
     (drawn from elementary's icons, Numix Circle and elementary-plus), under
     the GNU General Public License, version 3 (LICENSE, and Elementary/doc/
     COPYING; Elementary/doc/SOURCE says where they came from and what was
-    changed, doc/AUTHORS and doc/CONTRIBUTORS who drew them). Their origin,
-    as the owner records it: Ubuntu's source package elementary-icon-theme
-    (https://launchpad.net/ubuntu/+source/elementary-icon-theme), version
-    not recorded. That package's copyright file gives elementary's icons as
-    GPL-3.0-or-later; the set is conveyed under version 3 only, as that
-    allows. It is a separate
+    changed, doc/AUTHORS and doc/CONTRIBUTORS who drew them). Their origin:
+    the owner's copy of the theme, the archive elementary-add.zip of 1 May
+    2023 (SHA-256 c5ce6615...56fc5af6), whose AUTHORS names Alexey
+    Varfolomeev as the theme's author and elementary's icons
+    (https://github.com/elementary/icons, of which Ubuntu's source package
+    elementary-icon-theme is a copy), Numix Circle and elementary-plus as
+    the sources of its drawings; the theme states no version. Its COPYING is
+    the GNU General Public License, version 3; the set is conveyed under
+    version 3 only. It is a separate
     work, only aggregated with OSSys: OSSys only shows its pictures as icons.
 Elementary/own
     Eleven pictures drawn for OSSys in the theme's manner, OSSys's own, under
