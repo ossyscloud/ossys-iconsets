@@ -5,7 +5,18 @@ files of the elementary-add icon theme (a freedesktop.org icon theme drawn
 from elementary's icons, Numix Circle and elementary-plus: see AUTHORS and
 CONTRIBUTORS). No version is stated in the theme; the copy used has
 index.theme and its licence dated July 2019 and its icon directories
-January 2020. It was taken from a copy of the theme.
+January 2020.
+
+Where they came from. The OSSys project's owner records (24 December 2026)
+that the pictures were taken from Ubuntu's source package
+elementary-icon-theme (https://launchpad.net/ubuntu/+source/elementary-icon-theme).
+Its version was not recorded, and cannot be told from the files: compared on
+24 December 2026 with the package's published versions 2.7.1, 6.1.0, 7.3.1
+and 8.2.0 (their .orig tarballs), 34 of the 104 pictures taken from the theme
+have exactly the drawings (the same path data) of files in 6.1.0, 32 of files
+in 7.3.1, 15 in 8.2.0 and 4 in 2.7.1; the other 70, the theme's own additions
+(from Numix Circle and elementary-plus, as AUTHORS says), are in none of
+them. Version not recorded.
 
 make.py (OSSys's own, GPL-3.0-only, in components/ossys-iconsets/Elementary of
 OSSys's source) selected them and renamed them to OSSys's sprite names:
@@ -29,5 +40,10 @@ other product's logo. They are part of this set and under its
 licence (GPL-3.0-only).
 
 The pictures are licensed under the GNU General Public License, version 3
-(see COPYING). They are kept in the OSSys image as a separate work: OSSys
-only shows them as icons.
+(see COPYING): the package's own copyright file (debian/copyright, from
+6.1.0 on) gives elementary's icons as GPL-3.0-or-later (but a few action and
+cursor icons, GPL-2.0, none of them among these), and the theme's COPYING is
+version 3 of the licence. This set is conveyed under version 3 only
+(GPL-3.0-only), as "or any later version" allows, with OSSys's own files of
+it. They are kept in the OSSys image as a separate work: OSSys only shows
+them as icons.

@@ -3,10 +3,16 @@
 The icon set Elementary: a component of OSSys. It
 holds the icon set Elementary (/usr/iconsets/Elementary), pictures from the
 elementary-add icon theme, with eleven drawn for OSSys in its manner
-(Elementary/own), and make.py, which made the set.
+(Elementary/own), and make.py, which made the set. Origin, as the owner
+records it: Ubuntu's source package `elementary-icon-theme`
+(https://launchpad.net/ubuntu/+source/elementary-icon-theme), version not
+recorded (`Elementary/doc/SOURCE` says what a comparison with its published
+versions found).
 
 Licence: GPL-3.0-only, the pictures and OSSys's own files alike (make.py, the
-eleven pictures drawn for OSSys, the tests). NOTICE says which files are whose.
+eleven pictures drawn for OSSys, the tests); the package's copyright file gives
+elementary's icons as GPL-3.0-or-later, which allows conveying them under
+version 3 only. NOTICE says which files are whose.
 
 Optional: an image built without it simply does not offer the set. It
 builds on the base.
