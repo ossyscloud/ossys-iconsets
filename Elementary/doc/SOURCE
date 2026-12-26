@@ -38,15 +38,18 @@ attributes) and comments, writes the XML out again, and adds a viewBox
 taken from the width and height where the file had none, so that the
 picture scales.
 
-Eleven pictures are not the theme's: !doom.svg, !doom2.svg,
+Twelve pictures are not the theme's: !doom.svg, !doom2.svg,
 !mechanism.svg, !clawsmail.svg, !x2go.svg, !pdf.svg, !xplanet.svg,
-!paint.svg, !scribble.svg, !patience.svg and file_pdf.svg (the PDF file
-type, the same page as !pdf.svg; the theme's resembled another product's
-mark). The theme had icons for these
+!paint.svg, !scribble.svg, !patience.svg, !chat.svg and file_pdf.svg (the
+PDF file type, the same page as !pdf.svg; the theme's resembled another
+product's mark). The theme had icons for the first ten
 applications only in icons it drew for other products, so they were drawn
 anew for OSSys by the OSSys project (December 2026), in the theme's manner,
-and kept in own/ beside make.py, which copies them in last. They copy no
-other product's logo. They are part of this set and under its
+and kept in own/ beside make.py, which copies them in last. !chat.svg (the
+application Chat, 27 December 2026) was drawn the same way because the
+archive was not at hand when Chat was added; a chat picture of the theme's
+own, if it has one, may take its place through make.py's table. They copy
+no other product's logo. They are part of this set and under its
 licence (GPL-3.0-only).
 
 The pictures are licensed under the GNU General Public License, version 3

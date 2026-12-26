@@ -19,7 +19,7 @@ Elementary/!Sprites
     version 3 only. It is a separate
     work, only aggregated with OSSys: OSSys only shows its pictures as icons.
 Elementary/own
-    Eleven pictures drawn for OSSys in the theme's manner, OSSys's own, under
+    Twelve pictures drawn for OSSys in the theme's manner, OSSys's own, under
     the set's licence, GPL-3.0-only. Copyright (c) 2026, Nick Brown.
 Elementary/make.py, the tests, component.json, this NOTICE and README.md
     OSSys's own, under the same licence, GPL-3.0-only. Copyright (c) 2026,
