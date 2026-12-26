@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><radialGradient id="sh"><stop offset="0" stop-opacity=".4"/><stop offset="1" stop-opacity="0"/></radialGradient><linearGradient id="p" x1="0" y1="4" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3e3e3"/></linearGradient><linearGradient id="r" x1="0" y1="24" x2="0" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6ab0ea"/><stop offset="1" stop-color="#1d6fa5"/></linearGradient></defs>
+<ellipse cx="24" cy="44.5" rx="16" ry="2.2" fill="url(#sh)"/>
+<path d="M9.5 4.5H30L38.5 13V43.5H9.5Z" fill="url(#p)" stroke="#8f8f8f" stroke-linejoin="round"/>
+<path d="M30 4.5V13H38.5Z" fill="#d6d6d6" stroke="#8f8f8f" stroke-linejoin="round"/>
+<path d="M13 9.5H26M13 12.5H26" stroke="#b3b3b3"/>
+<path d="M13 19H35M13 23H35M13 27H31M13 31H27" stroke="#b3b3b3"/>
+<rect x="9.5" y="4.5" width="20.5" height="5" fill="url(#r)" stroke="#12466b"/>
+<path d="M26 42l2.6-9.8L40 21l4 4-11.2 11.4z" fill="#f2c14e" stroke="#8a6a12" stroke-linejoin="round"/>
+<path d="M26 42l1.2-4.4 3.2 3.2z" fill="#4a4a4a"/>
+<path d="M40 21l2-2 4 4-2 2z" fill="#e0607e" stroke="#8a2a40" stroke-linejoin="round"/>
+</svg>

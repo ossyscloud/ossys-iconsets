@@ -20,7 +20,8 @@
 # Then it copies in the pictures of own/ beside this script, which win over
 # the theme's: OSSys's own drawings of applications whose only counterparts
 # in the theme were icons of other products (!doom, !doom2, !mechanism,
-# !clawsmail, !x2go, !pdf, !xplanet, !paint, !scribble, !patience, !chat), and of
+# !clawsmail, !x2go, !pdf, !xplanet, !paint, !scribble, !patience, !chat, and the
+# office applications !write, !sheets and !slides), and of
 # the PDF file type (file_pdf, whose picture in the theme resembled another
 # product's mark; ours is the page of !pdf). They are
 # drawn in the theme's manner by the OSSys project and are under the

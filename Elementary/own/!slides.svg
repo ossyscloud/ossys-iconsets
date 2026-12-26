@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+<defs><radialGradient id="sh"><stop offset="0" stop-opacity=".4"/><stop offset="1" stop-opacity="0"/></radialGradient><linearGradient id="p" x1="0" y1="4" x2="0" y2="44" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3e3e3"/></linearGradient><linearGradient id="r" x1="0" y1="24" x2="0" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f5a04a"/><stop offset="1" stop-color="#c25b1b"/></linearGradient></defs>
+<ellipse cx="24" cy="44.5" rx="16" ry="2.2" fill="url(#sh)"/>
+<path d="M24 34v7M15 44.5l9-6.5 9 6.5" fill="none" stroke="#8f8f8f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="5.5" y="6.5" width="37" height="28" rx="2" fill="url(#p)" stroke="#8f8f8f"/>
+<rect x="7" y="8" width="34" height="7" fill="url(#r)"/>
+<path d="M10 20H24M10 24.5H24M10 29H20" stroke="#b3b3b3" stroke-width="1.6" stroke-linecap="round"/>
+<path d="M28 30v-7h4v7zM34 30V19h4v11z" fill="#4a8ad8" stroke="#1d4a8a" stroke-linejoin="round"/>
+</svg>
